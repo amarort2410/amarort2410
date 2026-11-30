@@ -1358,4 +1358,45 @@ footer a {
     }
 }
 
+/* FRASE ANIMADA VORTEX */
+
+.frase-vortex {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background: #08000d;
+    border-top: 2px solid #a020f0;
+    padding: 12px 0;
+    z-index: 9999;
+    box-shadow: 0 -3px 15px #a020f080;
+}
+
+.frase-vortex-contenido {
+    display: inline-block;
+    white-space: nowrap;
+    color: #d9a3ff;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 8px #a020f0,
+                 0 0 15px #a020f0;
+    animation: moverVortex 18s linear infinite;
+}
+
+@keyframes moverVortex {
+    from {
+        transform: translateX(100vw);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* ESPACIO PARA QUE LA FRASE NO TAPE EL CONTENIDO */
+body {
+    padding-bottom: 55px;
+}
+
 
